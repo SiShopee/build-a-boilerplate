@@ -225,3 +225,4 @@ rm fonts/
 rmdir -r fonts/
 ls --color=auto
 rm --help
+rm -r fonts/

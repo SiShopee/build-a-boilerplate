@@ -101,3 +101,6 @@ touch menlo.font
 ls --color=auto
 touch CodeAlly.svg
 touch CodeRoad.svg
+__vsc_prompt_cmd_original
+toucj freeCodeCamp/svg
+touch freeCodeCamp.svg

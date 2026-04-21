@@ -188,3 +188,24 @@ ls --color=auto
 mkdir client/assets/icons
 mv CodeAlly.svg client/assets/icons/
 find
+mv CodeRoad.svg client/assets/i
+mv CodeRoad.svg client/assets/icons/
+ls --color=auto
+find clin
+find client/
+find -name CodeRoad
+ls --color=auto
+rmdir client/assets/i
+cd client/assets/
+ls --color=auto
+mv i icons/CodeRoad.avg
+ls --color=auto
+cd icons/
+ls --color=auto
+mv CodeRoad.avg CodeRoad.svg
+ls --color=auto
+mv CodeRoad.svg ../../..
+ls --color=auto
+cd ../../..
+ls --color=auto
+mv CodeRoad.svg client/assets/icons/

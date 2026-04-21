@@ -159,3 +159,7 @@ mv ima images
 cd images/
 __vsc_prompt_cmd_original
 touch background.jpg
+cd ../..
+cd ..
+cd client/assets/images/
+cd ../../..

@@ -157,3 +157,5 @@ cd assets/
 mkdir ima
 mv ima images
 cd images/
+__vsc_prompt_cmd_original
+touch background.jpg

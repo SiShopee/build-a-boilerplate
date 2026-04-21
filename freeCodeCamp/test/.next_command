@@ -220,3 +220,8 @@ touch client/assets/fonts/lato-bold.ttf
 __vsc_prompt_cmd_original
 touch client/assets/fonts/lato-light.ttf
 find
+rmdir fonts/
+rm fonts/
+rmdir -r fonts/
+ls --color=auto
+rm --help

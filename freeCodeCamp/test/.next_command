@@ -163,3 +163,7 @@ cd ../..
 cd ..
 cd client/assets/images/
 cd ../../..
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+mkdir images/
+cd images/

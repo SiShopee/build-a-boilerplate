@@ -156,3 +156,4 @@ cd asa
 cd assets/
 mkdir ima
 mv ima images
+cd images/

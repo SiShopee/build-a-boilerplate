@@ -239,3 +239,5 @@ echo I mad this boilerplate >> README.md
 echo I made this boilerplate >> README.md
 mor README.md
 more README.md
+echo from the command line > README.md
+echo from the command line >> README.md

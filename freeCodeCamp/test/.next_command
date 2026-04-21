@@ -152,3 +152,5 @@ find
 cd client/
 mkdir as
 mv as assets
+cd asa
+cd assets/

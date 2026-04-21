@@ -168,3 +168,4 @@ __vsc_prompt_cmd_original
 mkdir images/
 cd images/
 ls --color=auto
+mv header.png ..

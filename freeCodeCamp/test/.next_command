@@ -68,3 +68,4 @@ ls --color=auto
 cd ..
 cd has
 cd src/
+pwd

@@ -69,3 +69,4 @@ cd ..
 cd has
 cd src/
 pwd
+ls --color=auto
